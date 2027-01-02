@@ -2,6 +2,10 @@
   "available": true,
   "videos": [
     {
+      "url": "https://drzeph.github.io/dr-zeph-portfolio/videos/movement.mp4",
+      "caption": "Jan 2027 — Movement System"
+    },
+    {
       "url": "https://drzeph.github.io/dr-zeph-portfolio/videos/combat.mp4",
       "caption": "Dec 2026 — Combat System"
     },
